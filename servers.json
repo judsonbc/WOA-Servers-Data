@@ -1,3 +1,12 @@
 {
-  "servers": []
+  "servers": [
+    {
+      "host": "world-of-ascension-7wwv.onrender.com",
+      "maxPlayers": 1000,
+      "name": "Milky Way",
+      "port": 443,
+      "region": "Singapore",
+      "roomId": "sg-1"
+    }
+  ]
 }
