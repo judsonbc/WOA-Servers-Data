@@ -11,14 +11,6 @@
     {
       "host": "vintage-kingston-directive-realize.trycloudflare.com",
       "maxPlayers": 0,
-      "name": "my-server",
-      "port": 8080,
-      "region": "asia",
-      "roomId": "my-server"
-    },
-    {
-      "host": "vintage-kingston-directive-realize.trycloudflare.com",
-      "maxPlayers": 0,
       "name": "test-server",
       "port": 8080,
       "region": "asia",
