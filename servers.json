@@ -1,20 +1,20 @@
 {
   "servers": [
     {
-      "host": "world-of-ascension-7wwv.onrender.com",
-      "maxPlayers": 1000,
-      "name": "Milky Way",
-      "port": 443,
-      "region": "Singapore",
-      "roomId": "sg-1"
-    },
-    {
       "host": "vintage-kingston-directive-realize.trycloudflare.com",
       "maxPlayers": 0,
       "name": "test-server",
       "port": 8080,
       "region": "asia",
       "roomId": "test-server"
+    },
+    {
+      "host": "world-of-ascension-ql0r.onrender.com",
+      "maxPlayers": 1000,
+      "name": "Milky Way",
+      "port": 443,
+      "region": "Singapore",
+      "roomId": "sg-1"
     }
   ]
 }
