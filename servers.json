@@ -15,14 +15,6 @@
       "port": 443,
       "region": "Singapore",
       "roomId": "milky-way"
-    },
-    {
-      "host": "localhost",
-      "maxPlayers": 11,
-      "name": "Local",
-      "port": 80,
-      "region": "Local",
-      "roomId": "1"
     }
   ]
 }
