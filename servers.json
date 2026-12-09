@@ -7,14 +7,6 @@
       "port": 8080,
       "region": "asia",
       "roomId": "test-server"
-    },
-    {
-      "host": "world-of-ascension-ql0r.onrender.com",
-      "maxPlayers": 1000,
-      "name": "Milky Way",
-      "port": 443,
-      "region": "Singapore",
-      "roomId": "milky-way"
     }
   ]
 }
