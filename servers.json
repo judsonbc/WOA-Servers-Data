@@ -23,14 +23,6 @@
       "port": 443,
       "region": "Singapore",
       "roomId": "milky-way-1"
-    },
-    {
-      "host": "world-of-ascension-gpjf.onrender.com",
-      "maxPlayers": 1000,
-      "name": "Milky Way 2",
-      "port": 443,
-      "region": "Singapore",
-      "roomId": "milky-way-2"
     }
   ]
 }
